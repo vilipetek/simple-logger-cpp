@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Demo",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/demo",
+            "cwd": "${workspaceFolder}/build",
+            "MIMode": "gdb",
+            "preLaunchTask": "build demo"
+        },
+        {
+            "name": "Tests",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/logger_test",
+            "cwd": "${workspaceFolder}/build",
+            "MIMode": "gdb",
+            "preLaunchTask": "build tests"
+        }
+    ]
+}
